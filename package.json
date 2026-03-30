@@ -1,0 +1,24 @@
+{
+  "name": "komiku-extension",
+  "version": "0.8.0",
+  "repositoryName": "Komiku Paperback Extension",
+  "description": "Paperback extension for komiku.org",
+  "baseURL": "https://arzek.github.io/paperback-komiku",
+  "main": "index.js",
+  "scripts": {
+    "bundle": "npx paperback bundle",
+    "serve": "npx paperback serve",
+    "test": "npx paperback test"
+  },
+  "author": "artembondarchuk",
+  "license": "GPL-3.0-or-later",
+  "devDependencies": {
+    "@tsconfig/recommended": "^1.0.1",
+    "typescript": "^4.9.5"
+  },
+  "dependencies": {
+    "@paperback/toolchain": "^0.8.7",
+    "@paperback/types": "^0.8.7",
+    "cheerio": "^1.0.0"
+  }
+}
